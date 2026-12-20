@@ -854,7 +854,7 @@ function drawHint() {
     (reduce ? .72 : .48 + .39 * Math.cos(age * Math.PI));
 
   c.fillStyle = "#D4CCBF";
-  const hintSize = Math.max(artSettings.hintSize, 12 * W / artCanvas.clientWidth);
+  const hintSize = Math.max(artSettings.hintSize, 14 * W / artCanvas.clientWidth);
   c.font = "300 " + hintSize + "px system-ui, sans-serif";
   c.textAlign = "center";
   c.textBaseline = "middle";
