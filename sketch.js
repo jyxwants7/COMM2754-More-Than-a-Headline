@@ -42,7 +42,7 @@ paperAudio.volume = 0.5;
 // Text, size, y position, delay (seconds), colour
 const memorialLines = [
   ["Jacky Liang", 64, 497, 0.15, "#d1ccc1"],
-  ["Rest in peace.", 24, 550, 2.25, "#a49b8a"]
+  ["Rest in peace.", 24, 560, 2.25, "#a49b8a"]
 ];
 let artCanvas;
 let c;
