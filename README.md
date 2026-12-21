@@ -22,6 +22,16 @@ and reflect on the human lives behind them.
 https://jyxwants7.github.io/COMM2754-More-Than-a-Headline/
 
 
+## Running Locally
+
+To run the project locally, open the project folder
+in VS Code and launch index.html using Live Server,
+or use another local web server.
+
+Opening index.html directly may prevent assets from
+loading due to browser security restrictions.
+
+
 ## Interaction
 
 - Click or tap the lamp to illuminate the artwork.
